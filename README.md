@@ -48,6 +48,7 @@ The table below is sorted by **Company Size / Valuation (Descending)**:
 | **[Boosteroid](https://boosteroid.com/)** | Independent cloud gaming platform offering broad PC title access with server locations across Europe and US. | **Ultra**: **€12.89/month** (€7.49/mo billed annually) . **Ultra Pro**: **€14.89/month** | **No free tier** (Requires active paid plan; connection latency testing free on website) | **~$10M+ Raised** (Private startup) |
 | **[Antstream Arcade](https://www.antstream.com/)** | Retro game streaming platform featuring over 1,300 licensed retro classics and global tournament challenges. | **Monthly**: **~$4.99/month** (R$24.90) . **Yearly**: **~$20/year** (R$99.90) | **7-day free trial** (Available on annual subscription tier) | **~$10M+ Raised** (Private VC funded) |
 | **[AirGPU](https://airgpu.com/)** | On-demand cloud GPU virtual machines built specifically for cloud gaming and graphics applications. | **STANDARD**: **$0.99/hour** . **ENTERPRISE**: **$1.49/hour** | **SHARED evaluation tier**: 1 workspace for non-production testing; **$600 trial credits** | **~$5M+ Raised** (Private bootstrapped/VC) |
+| **[Ministry of Gaming](https://www.ministryofgaming.com/)** | Peer-to-peer marketplace for playing on a host’s spare gaming PC through a web browser. Hosts choose which games to install. | Host-set hourly rate | Not listed | Not listed |
 
 ---
 
